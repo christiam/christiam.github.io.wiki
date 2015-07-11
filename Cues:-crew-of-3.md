@@ -20,7 +20,7 @@
 ### Prepare to lower Spinnaker
 * Mast crew does [[steps 1-2|Mast-crew:-Lowering-the-spinnaker-on-port-tack]]
 * Middle crew flies spinnaker, gives slack to mast crew as needed
-* Skipper calls this a few boat lengths before leeward mark, brings CB down
+* Skipper calls this a few boat lengths before leeward mark, brings centerboard down
 
 ### Lower the Spinnaker
 * Mast crew does [[steps 3-7|Mast-crew:-Lowering-the-spinnaker-on-port-tack]]
