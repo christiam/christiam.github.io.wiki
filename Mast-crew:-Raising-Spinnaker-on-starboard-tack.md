@@ -1,5 +1,3 @@
-
-### Raising spinnaker on starboard tack:
 1. Set up spinnaker pole
    1. Guy: Attach fwd end to starboard line (the guy)
    1. Hook: Attach topping lift hook
@@ -12,7 +10,8 @@
 6. Push spinnaker pole forward while middle crew pulls in the guy.
 7. Put guy under chain plate hook
 
-Once the spinnaker is up, its pole should be perpendicular to the wind (more
+# Tips
+* Once the spinnaker is up, its pole should be perpendicular to the wind (more
 or less aligned with the boom).
-Lower tip of pole in light winds, raise it in high winds.
+* Lower tip of pole in light winds, raise it in high winds.
 
