@@ -7,7 +7,7 @@
 3. Release the snap shackle on spinnaker head on port
 4. Check spinnaker halyard for twists, fix them if needed
 5. RAISE spinnaker quickly, yell "made" when done
-6. Push spinnaker pole forward while middle crew pulls in the guy.
+6. Push spinnaker pole forward while middle crew/skipper pulls in the guy.
 7. Put guy under chain plate hook
 
 # Tips
