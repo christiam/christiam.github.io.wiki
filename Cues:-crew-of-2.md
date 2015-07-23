@@ -6,7 +6,7 @@
 * Crew does [[steps 5-7|Mast-crew:-Raising-Spinnaker-on-starboard-tack]] 
 * Skipper calls this as the boat bears off to downwind leg, 
     * sets proper course
-    * pulls in guy after spinnaker is up to help crew (while crew pushes pole fwd
+    * pulls in guy after spinnaker is up while crew pushes pole fwd
     * raises centerboard
 
 ### Prepare to Gybe
