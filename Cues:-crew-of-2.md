@@ -1,6 +1,6 @@
 ### Prepare Spinnaker
 * Crew does [[steps 1-4|Mast-crew:-Raising-Spinnaker-on-starboard-tack]] 
-* Skipper calls this a few boat lengths before windward mark, gets ready to raise centerboard
+* Skipper calls this a few boat lengths before windward mark, gets ready to raise centerboard, pulls in guy after spinnaker is up to help crew
 
 ### Raise Spinnaker
 * Crew does [[steps 5-7|Mast-crew:-Raising-Spinnaker-on-starboard-tack]] 
