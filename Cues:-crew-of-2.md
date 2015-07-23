@@ -1,10 +1,13 @@
 ### Prepare Spinnaker
 * Crew does [[steps 1-4|Mast-crew:-Raising-Spinnaker-on-starboard-tack]] 
-* Skipper calls this a few boat lengths before windward mark, gets ready to raise centerboard, pulls in guy after spinnaker is up to help crew
+* Skipper calls this a few boat lengths before windward mark, gets ready to raise centerboard
 
 ### Raise Spinnaker
 * Crew does [[steps 5-7|Mast-crew:-Raising-Spinnaker-on-starboard-tack]] 
-* Skipper calls this as the boat bears off to downwind leg, sets proper course, raises centerboard
+* Skipper calls this as the boat bears off to downwind leg, 
+    * sets proper course
+    * pulls in guy after spinnaker is up to help crew (while crew pushes pole fwd
+    * raises centerboard
 
 ### Prepare to Gybe
 * Crew makes sure jib sheet isn't cleated, does [[steps 1-3|Mast-crew:-Gybing]] 
