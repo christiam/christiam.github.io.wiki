@@ -13,6 +13,7 @@
 4. Spinnaker
     1. Fly when needed.
     2. Give slack on lines to front crew
+5. Boom: push out on downwind legs as requested
 
 # Jib Trimming
 1. **_Inside_** tell tale angry => **_Trim in_**
