@@ -1,4 +1,7 @@
-1. ***Without disturbing the spinnaker shape***: Release pole from mast ring, then from topping lift, then guy 
+1. ***Without disturbing the spinnaker shape***: 
+     1. Release pole from mast ring,
+     2. Then from topping lift, 
+     3. Then guy 
 2. Store pole under starboard bench
 3. Duck under lazy jib sheet so it's over your neck
 4. Gather port spinnaker clew
