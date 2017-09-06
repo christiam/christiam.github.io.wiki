@@ -6,6 +6,6 @@
 1. [Crew of 3](https://github.com/christiam/christiam.github.io/wiki/Cues:-crew-of-3)
 # Tips
 1. [[Raising spinnaker|Mast-crew:-Raising-Spinnaker-on-starboard-tack]] 
-1. [[Lowering spinnaker|Mast-crew:-Lowering-Spinnaker-on-port-tack]] 
-1. [[Gybing|Mast-crew:-Gybiing]] 
+1. [[Lowering spinnaker|Mast-crew:-Lowering-the-spinnaker-on-port-tack]] 
+1. [[Gybing|Mast-crew:-Gybing]] 
 1. [[Upwind/downwind|Mast-crew:-Going-upwind-downwind]] 
