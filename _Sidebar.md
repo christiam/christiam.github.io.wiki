@@ -12,3 +12,6 @@
 1. [[Lowering spinnaker|Mast-crew:-Lowering-the-spinnaker-on-port-tack]] 
 1. [[Gybing|Mast-crew:-Gybing]] 
 1. [[Upwind/downwind|Mast-crew:-Going-upwind-downwind]] 
+# Practice/Racing
+1. [[Drills|Sailing-drills]]
+1. [[Pre-race checklist|Flying-Scot-PreRace]]
