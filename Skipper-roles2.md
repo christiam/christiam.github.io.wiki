@@ -14,7 +14,7 @@
     1. Steering
     2. Boat balance
 5. Spinnaker
-    1. Help pre-feed guy, 
+    1. Help pre-feed guy
     2. Provide slack for takedown
 6. Jib sheet
     1. Pre-set before leeward mark
