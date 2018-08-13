@@ -10,3 +10,4 @@
     * Lanyard on spinnaker pole
     * Outhaul, cunnningham, boom vang
 8. Jib sheet knot about 6" away from clew
+9. Leave boom crutch in back to push boom away on downwind legs
